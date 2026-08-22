@@ -11,7 +11,7 @@ darker_background = "#050a0f"
 lighter_background = "#14212c"
 
 foreground = "#d7e5ee"
-dark_foreground = "#667887"
+dark_foreground = "#7a92a5"
 light_foreground = "#9eb3c2"
 bright_foreground = "#f1f7fb"
 
@@ -33,4 +33,6 @@ bright_magenta = "#ddd6fe"
 
 # Quiet ice border: accent at ~60% so it reads as glass, not RGB neon.
 hyprland_active_border = "rgba(7dd3fc99)"
-hyprland_inactive_border = "rgba(263746aa)"
+# Lighter + higher alpha than `muted` alone so inactive panes still read as a
+# boundary through blur, without competing with the active cyan border.
+hyprland_inactive_border = "rgba(3d5870e0)"
