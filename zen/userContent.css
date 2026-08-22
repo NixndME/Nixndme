@@ -1,0 +1,26 @@
+/* nixndme — content-side touches. Scoped to privileged/blank pages only
+   so real websites keep their own design; this never reskins arbitrary
+   http(s) content. */
+
+@-moz-document url(about:blank), url(about:newtab), url(about:home), url(about:privatebrowsing) {
+  :root {
+    background-color: #08090a !important;
+  }
+}
+
+/* Cosmetic only — safe site-wide: selection tint + scrollbar colors */
+* {
+  scrollbar-color: #635a7a #08090a;
+}
+
+::selection {
+  background-color: #635a7a;
+  color: #f5f7fa;
+}
+
+@-moz-document url-prefix(about:) {
+  ::selection {
+    background-color: #635a7a;
+    color: #f5f7fa;
+  }
+}

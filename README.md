@@ -51,3 +51,18 @@ omarchy theme set nixndme
   cp hypr/looknfeel.lua ~/.config/hypr/looknfeel.lua
   hyprctl reload
   ```
+
+- `zen/` — matching theme for the Zen browser chrome (toolbar, tabs, URL
+  bar, popups, sidebar) plus a content-side stylesheet scoped to
+  privileged/blank pages only, so real websites are never touched. Also
+  **not** pulled in by `omarchy theme install`. To restore on a fresh
+  machine, copy into your Zen profile's `chrome/` folder (find the profile
+  dir with `ls ~/.config/zen/`) and enable the one required pref:
+
+  ```sh
+  PROFILE=~/.config/zen/<your-profile-dir>
+  mkdir -p "$PROFILE/chrome"
+  cp zen/userChrome.css zen/userContent.css "$PROFILE/chrome/"
+  cp zen/user.js "$PROFILE/user.js"
+  # then restart Zen
+  ```
