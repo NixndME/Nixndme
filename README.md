@@ -1,13 +1,17 @@
 # Nixndme
 
-A dark, frosted-glass [Omarchy](https://omarchy.org/) theme. Charcoal-blue
-base (`#0b1219`) with a restrained ice-cyan accent (`#7dd3fc`), tuned for
-low-light coding and for not looking like a Christmas tree when someone's
-reading your screen over your shoulder at a coffee shop.
+A dark, frosted-glass [Omarchy](https://omarchy.org/) theme, née "Wetware."
+Neutral graphite base (`#08090a`) with a phosphor-green primary signal
+(`#4ade80`) and a violet secondary (`#b79cfb`) — built for tiling a dozen
+panes at 2am and thinking in graphs. Colder and more synthetic than a
+typical blue-charcoal theme; more "neural net" than "cozy."
 
 Drives the compositor blur/opacity, the bar/lock/menu surfaces, and every
 templated app Omarchy themes (terminal, btop, neovim, vscode, etc.) from a
-single `colors.toml`.
+single `colors.toml`. Every text/border contrast pair was checked against
+WCAG AA before shipping — dim text sits at 5.7:1, the inactive window
+border blends to ~2.3:1 against the background, both picked to stay legible
+even with several tiled panes open and dimmed at once.
 
 ## Install
 
@@ -28,14 +32,20 @@ omarchy theme set nixndme
 
 - `colors.toml` — the palette every other config derives from
 - `shell.toml` — bar, lock screen, launcher, popups, notifications
-- `icons.theme` — `Yaru-blue-dark`
-- `backgrounds/` — 6 wallpapers, all dark (measured 5–30% mean brightness):
-  moody photo backgrounds plus two hand-built abstracts (`circuit-grid`,
-  `frosted-shards`) matching the palette
+- `icons.theme` — `Yaru-dark`
+- `backgrounds/` — 3 dark abstracts, all hand-built to match the palette:
+  - `synapse-web` — a neural/node-link graph, interest kept to the corners
+    so it doesn't fight tiled windows for attention
+  - `void-grid` — near-solid black with a faint grid and a single cursor
+    glyph, for when even the graph is too much
+  - `synapse-glass` (default) — broad overlapping green/violet/cyan glow
+    fields spread across the frame, built specifically to give the
+    compositor blur something to diffuse into a visible frosted-glass look
 - `hypr/looknfeel.lua` — window-manager feel (gaps, rounding, blur,
-  inactive-window dim, focus border). **Not** pulled in by `omarchy theme
-  install` — that command only clones the theme files above. To restore this
-  on a fresh machine, copy it in manually:
+  inactive-window dim, focus border/rounding highlight — no glow, tried
+  twice and rejected both times as too spread-out). **Not** pulled in by
+  `omarchy theme install` — that command only clones the theme files above.
+  To restore this on a fresh machine, copy it in manually:
 
   ```sh
   cp hypr/looknfeel.lua ~/.config/hypr/looknfeel.lua

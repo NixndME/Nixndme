@@ -1,38 +1,42 @@
 mode = "dark"
 
-# Nixndme: a dark blue-charcoal palette designed for frosted surfaces.
-accent = "#7dd3fc"
-selection = "#21445c"
-muted = "#263746"
+# Nixndme: neutral graphite base, phosphor-green primary signal, violet
+# secondary — built for tiling a dozen panes at 2am and thinking in graphs.
+# Cold and synthetic rather than warm, more "neural net" than "frosted
+# glass" on its own — the frosted look comes from the wallpaper + the
+# global Hyprland blur/opacity in ~/.config/hypr/looknfeel.lua.
+accent = "#4ade80"
+selection = "#251c3d"
+muted = "#2a2d31"
 
-background = "#0b1219"
-dark_background = "#080e14"
-darker_background = "#050a0f"
-lighter_background = "#14212c"
+background = "#08090a"
+dark_background = "#050506"
+darker_background = "#020203"
+lighter_background = "#17191c"
 
-foreground = "#d7e5ee"
-dark_foreground = "#7a92a5"
-light_foreground = "#9eb3c2"
-bright_foreground = "#f1f7fb"
+foreground = "#e7eaee"
+dark_foreground = "#828a94"
+light_foreground = "#a9b0ba"
+bright_foreground = "#f5f7fa"
 
-red = "#fb7185"
+red = "#f87171"
 yellow = "#fbbf24"
 orange = "#fb923c"
-green = "#86efac"
-cyan = "#67e8f9"
-blue = "#7dd3fc"
-magenta = "#c4b5fd"
+green = "#4ade80"
+cyan = "#22d3ee"
+blue = "#60a5fa"
+magenta = "#b79cfb"
 brown = "#a8785c"
 
-bright_red = "#fda4af"
-bright_yellow = "#fde68a"
-bright_green = "#bbf7d0"
-bright_cyan = "#a5f3fc"
-bright_blue = "#bae6fd"
-bright_magenta = "#ddd6fe"
+bright_red = "#fca5a5"
+bright_yellow = "#fde047"
+bright_green = "#86efac"
+bright_cyan = "#67e8f9"
+bright_blue = "#93c5fd"
+bright_magenta = "#d8b4fe"
 
-# Quiet ice border: accent at ~60% so it reads as glass, not RGB neon.
-hyprland_active_border = "rgba(7dd3fc99)"
-# Lighter + higher alpha than `muted` alone so inactive panes still read as a
-# boundary through blur, without competing with the active cyan border.
-hyprland_inactive_border = "rgba(3d5870e0)"
+# Crisp border only, no glow — learned that lesson on Nixndme. Active reads
+# clearly (5.4:1 vs bg); inactive is a violet-gray dialed up to ~2.3:1 so it
+# stays a real boundary line even across a dozen tiled panes.
+hyprland_active_border = "rgba(4ade80aa)"
+hyprland_inactive_border = "rgba(574b73ea)"
