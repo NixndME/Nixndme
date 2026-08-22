@@ -75,3 +75,16 @@ omarchy theme set nixndme
   cp zen/user.js "$PROFILE/user.js"
   # then restart Zen
   ```
+
+- `branding/screensaver.txt` — the idle-timeout screensaver text, replacing
+  Omarchy's stock "OMARCHY" wordmark with "NIXNDME". Built with
+  `toilet -f mono12 "NIXNDME"` — a font-image-transcode approach was tried
+  first and looked noisy/illegible once actually running as the
+  screensaver; a purpose-built block-letter banner tool held up much
+  better. Also **not** pulled in by `omarchy theme install`. To restore on
+  a fresh machine:
+
+  ```sh
+  cp branding/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
+  omarchy-launch-screensaver force   # preview it immediately
+  ```
