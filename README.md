@@ -43,12 +43,21 @@ omarchy theme set nixndme
     compositor blur something to diffuse into a visible frosted-glass look
 - `hypr/looknfeel.lua` — window-manager feel (gaps, rounding, blur,
   inactive-window dim, focus border/rounding highlight — no glow, tried
-  twice and rejected both times as too spread-out). **Not** pulled in by
-  `omarchy theme install` — that command only clones the theme files above.
-  To restore this on a fresh machine, copy it in manually:
+  twice and rejected both times as too spread-out).
+- `hypr/bindings.lua` — personal keybinding overrides. Currently: `SUPER+A`
+  select-all, injected as a real Ctrl+A into the focused window (same
+  technique Omarchy's own SUPER+C/V/X universal clipboard bindings use),
+  skipped inside terminals on purpose since Ctrl+A there is shell
+  line-editing / the tmux prefix, not select-all. Also carries a few
+  machine-specific `hl.unbind` calls from this install's debloat setup —
+  worth a skim before reusing verbatim elsewhere.
+
+  Neither `hypr/*` file is pulled in by `omarchy theme install` — that
+  command only clones the theme files above. To restore these on a fresh
+  machine, copy them in manually:
 
   ```sh
-  cp hypr/looknfeel.lua ~/.config/hypr/looknfeel.lua
+  cp hypr/looknfeel.lua hypr/bindings.lua ~/.config/hypr/
   hyprctl reload
   ```
 
