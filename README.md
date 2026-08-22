@@ -32,3 +32,12 @@ omarchy theme set nixndme
 - `backgrounds/` — 6 wallpapers, all dark (measured 5–30% mean brightness):
   moody photo backgrounds plus two hand-built abstracts (`circuit-grid`,
   `frosted-shards`) matching the palette
+- `hypr/looknfeel.lua` — window-manager feel (gaps, rounding, blur,
+  inactive-window dim, focus border). **Not** pulled in by `omarchy theme
+  install` — that command only clones the theme files above. To restore this
+  on a fresh machine, copy it in manually:
+
+  ```sh
+  cp hypr/looknfeel.lua ~/.config/hypr/looknfeel.lua
+  hyprctl reload
+  ```
