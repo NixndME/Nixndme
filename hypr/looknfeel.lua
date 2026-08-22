@@ -18,11 +18,11 @@ hl.config({
     dim_strength = 0.35,
     blur = {
       enabled = true,
-      size = 14,
+      size = 16,
       passes = 4,
       noise = 0.02,
       ignore_opacity = true,
-      vibrancy = 0.22,
+      vibrancy = 0.26,
       vibrancy_darkness = 0.25,
     },
     -- Glow tried twice now and rejected both times — reverted to last
@@ -34,7 +34,7 @@ hl.config({
   },
 })
 
-o.window({ tag = "default-opacity" }, { opacity = "0.85 0.78" })
+o.window({ tag = "default-opacity" }, { opacity = "0.94 0.65" })
 
 -- Contrast highlight: the focused window gets a visibly thicker border and
 -- slightly larger rounding. Unfocused stays at the base 2px / 10px rounding.
