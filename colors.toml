@@ -1,0 +1,36 @@
+mode = "dark"
+
+# Nixndme: a dark blue-charcoal palette designed for frosted surfaces.
+accent = "#7dd3fc"
+selection = "#21445c"
+muted = "#263746"
+
+background = "#0b1219"
+dark_background = "#080e14"
+darker_background = "#050a0f"
+lighter_background = "#14212c"
+
+foreground = "#d7e5ee"
+dark_foreground = "#667887"
+light_foreground = "#9eb3c2"
+bright_foreground = "#f1f7fb"
+
+red = "#fb7185"
+yellow = "#fbbf24"
+orange = "#fb923c"
+green = "#86efac"
+cyan = "#67e8f9"
+blue = "#7dd3fc"
+magenta = "#c4b5fd"
+brown = "#a8785c"
+
+bright_red = "#fda4af"
+bright_yellow = "#fde68a"
+bright_green = "#bbf7d0"
+bright_cyan = "#a5f3fc"
+bright_blue = "#bae6fd"
+bright_magenta = "#ddd6fe"
+
+# Quiet ice border: accent at ~60% so it reads as glass, not RGB neon.
+hyprland_active_border = "rgba(7dd3fc99)"
+hyprland_inactive_border = "rgba(263746aa)"
