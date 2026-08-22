@@ -6,7 +6,11 @@ mode = "dark"
 # glass" on its own — the frosted look comes from the wallpaper + the
 # global Hyprland blur/opacity in ~/.config/hypr/looknfeel.lua.
 accent = "#4ade80"
-selection = "#251c3d"
+# Lightened well past the rest of the dark palette on purpose: at
+# near-black luminance, a "moody" selection color is functionally
+# invisible, and gets worse once dim_inactive darkens it further. This one
+# holds ~3.1:1 against the background focused, ~1.9:1 dimmed (was 1.25 / 1.12).
+selection = "#635a7a"
 muted = "#2a2d31"
 
 background = "#08090a"
