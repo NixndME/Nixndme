@@ -25,8 +25,9 @@ hl.config({
       vibrancy = 0.22,
       vibrancy_darkness = 0.25,
     },
-    -- No glow/shadow bleed — focus is a crisp border highlight instead
-    -- (see hyprland_active_border in colors.toml), zero spread.
+    -- Glow tried twice now and rejected both times — reverted to last
+    -- known-good: no shadow/glow at all. Focus is the border + rounding
+    -- rules below only, zero spread.
     shadow = {
       enabled = false,
     },
@@ -34,6 +35,14 @@ hl.config({
 })
 
 o.window({ tag = "default-opacity" }, { opacity = "0.85 0.78" })
+
+-- Contrast highlight: the focused window gets a visibly thicker border and
+-- slightly larger rounding. Unfocused stays at the base 2px / 10px rounding.
+o.window({ focus = true }, { border_size = 3, rounding = 13 })
+
+-- Snappier focus feedback: border reacts faster than the rest of the UI so
+-- switching focus reads as an instant snap, not a decorative fade.
+hl.animation({ leaf = "border", enabled = true, speed = 3, bezier = "quick" })
 
 -- https://wiki.hypr.land/Configuring/Basics/Variables/#general
 -- hl.config({
